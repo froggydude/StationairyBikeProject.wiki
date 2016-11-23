@@ -1,0 +1,16 @@
+## Some Features To be added  
+### Overall
+* Make it work! (they don't communicate that well)
+
+###  Processing Side of things
+* change colors and shapes based on revolutions/min(cadence) and speed  
+* create a database to link to excel(Processing will output a .csv per session)  
+
+###  Arduino Side of things
+* Send a string of elements at 115200bps, "speed, cadence, heartrate>"
+* Make the readings floats  
+* Use interrupts  
+
+###  Excel
+* Update with current format  
+* Add charts with corresponding .csv values, i.e.: spd/hr,cad/hr stuff like that
